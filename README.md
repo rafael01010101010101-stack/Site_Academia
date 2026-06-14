@@ -1,23 +1,25 @@
 # Portal Web - Academia & Fitness Center 🏋️‍♂️💪
 
-Este é um projeto de desenvolvimento web focado na criação de uma interface institucional moderna, limpa e totalmente voltada para o segmento fitness e de academias. O objetivo principal foi consolidar conceitos de design de interface, experiência do usuário (UX/UI) para serviços e estruturação semântica.
+Este é um projeto de desenvolvimento web completo (Full-Stack básico) focado na criação de uma interface institucional moderna, dinâmica e totalmente voltada para o segmento fitness. A aplicação une um design responsivo na linha de frente com processamento de dados no servidor para simular um sistema real de gerenciamento de academia.
 
 ---
 
 ## 🎨 Destaques do Projeto
 - **Design Moderno e Energético:** Uso de uma paleta de cores e tipografia que transmitem a energia, foco e dinamismo do ambiente de treino.
-- **Divisão Institucional Eficiente:** Layout estruturado manualmente para apresentar informações essenciais, como planos de matrícula, modalidades de treino, horários e diferenciais da estrutura.
-- **Foco em Conversão:** Posicionamento estratégico de botões de ação (Call to Action) simulando canais para pré-matrícula ou contato com consultores.
+- **Interatividade em Tempo Real:** Elementos dinâmicos na tela para melhorar a experiência do usuário durante a navegação.
+- **Integração com Back-End:** Processamento lógico de formulários (como pré-matrícula ou contato) rodando direto no servidor.
 
-## 🛠️ Tecnologias Utilizadas
-- **HTML5:** Para a estruturação semântica da página, garantindo acessibilidade e boa indexação.
-- **CSS:** Para a estilização visual completa, alinhamento de componentes e identidade estética do portal.
+## 🛠️ Stack Tecnológica
+- **HTML5:** Estruturação semântica de todas as páginas e seções do portal.
+- **CSS:** Estilização visual completa, alinhamento de componentes e identidade estética.
+- **JavaScript:** Manipulação do DOM para criar interatividade e comportamentos dinâmicos no front-end.
+- **PHP:** Desenvolvimento da lógica de back-end para recebimento, validação e processamento dos dados enviados pelos formulários.
 - **Ambiente:** Desenvolvido utilizando o Visual Studio Code.
 
 ---
 
 ## 📈 Aprendizados Consolidados
-Desenvolver este portal institucional permitiu a evolução de competências práticas essenciais em front-end:
-1. **Arquitetura de Informação:** Organização de seções de forma lógica para guiar a navegação do usuário de maneira fluida e intuitiva.
-2. **Estilização e Alinhamento Manual:** Aplicação prática de propriedades de layout do CSS para posicionar tabelas de preços, cards de modalidades e imagens de forma harmônica.
-3. **Padrão Estético Corporativo:** Desenvolvimento de uma interface que simula as necessidades reais de comunicação visual de uma empresa do setor fitness.# Site_Academia
+O desenvolvimento deste portal institucional permitiu a evolução de competências Full-Stack essenciais:
+1. **Comunicação Front-End e Back-End:** Compreensão prática de como os dados saem dos campos do formulário HTML, passam pela validação e são processados pelo script PHP no servidor.
+2. **Programação Baseada em Scripts:** Aplicação de lógica de programação (variáveis, condicionais e funções) tanto no navegador com JavaScript quanto no servidor com PHP.
+3. **Manipulação Manual de Layout e Comportamento:** Criação de uma interface totalmente feita à mão, garantindo controle absoluto sobre o estilo (CSS) e o comportamento dinâmico (JS) da página.
